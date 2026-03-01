@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timey Macro Pad - Packaging Reveal</title>
+    <meta name="description" content="Cinematic packaging reveal for the Timey Macro Pad. Modern Cyberpunk aesthetic.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Nunito:wght@300;400;600;700&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <div id="scanline-overlay"></div>
+
+    <nav class="glass-nav">
+        <div class="logo">
+            <img src="images/logo.png" alt="Timey Logo" class="logo-img">
+        </div>
+        <div class="nav-links">
+            <a href="#obsidian">MIDNIGHT BLACK</a>
+            <a href="#glacier">ARCTIC WHITE</a>
+            <a href="#architecture">ARCHITECTURE</a>
+            <a href="#sleeve">THE SLEEVE</a>
+        </div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Panel 1: Black Variant -->
+        <section id="obsidian" class="panel">
+            <div class="split-col content-col">
+                <div class="section-text">
+                    <div class="section-indicator neon-cyan">01 // MIDNIGHT BLACK EDITION</div>
+                    <h2 class="section-title">EMBRACE THE DARKNESS</h2>
+                    <p class="section-desc">The Midnight Black Edition of the Timey Macro Pad is encased in a premium,
+                        charcoal-textured hard cardboard box. Designed with a monolithic profile, its deep dark tones
+                        absorb light, letting the silver foil branding shine with unparalleled elegance.</p>
+                </div>
+            </div>
+            <div class="split-col image-col">
+                <div class="media-container glowing-border">
+                    <img src="images/product-1.jpg.png" alt="Timey Macro Pad Black Variant">
+                </div>
+            </div>
+        </section>
+
+        <!-- Panel 2: White Variant -->
+        <section id="glacier" class="panel reverse">
+            <div class="split-col image-col">
+                <div class="media-container glowing-border pink-glow">
+                    <img src="images/product-2.jpg.png" alt="Timey Macro Pad White Variant">
+                </div>
+            </div>
+            <div class="split-col content-col">
+                <div class="section-text">
+                    <div class="section-indicator neon-pink">02 // ARCTIC WHITE EDITION</div>
+                    <h2 class="section-title">STARK & MODERN</h2>
+                    <p class="section-desc">Stark, clean, and unmistakably modern. The Arctic White Edition offers a
+                        pristine, textured white finish. This variant contrasts perfectly with the dark interior,
+                        creating a dramatic reveal that highlights the sleek curves and glowing elements of the Timey
+                        Macro Pad.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Panel 3: Close up elements -->
+        <section id="architecture" class="panel">
+            <div class="split-col content-col">
+                <div class="section-text">
+                    <div class="section-indicator neon-yellow">03 // ARCHITECTURE</div>
+                    <h2 class="section-title">PRECISION ENGINEERED</h2>
+                    <p class="section-desc">Every layer is engineered for perfection. The foundation is an ultra-rigid
+                        hard cardboard shell, coupled with a magnetic lid featuring two embedded neodymium magnets for a
+                        satisfying snap. Inside, a custom-cut high-density foam block cradles the macro pad—absorbing
+                        shocks and perfectly protecting your gear.</p>
+                </div>
+            </div>
+            <div class="split-col image-col">
+                <div class="media-container glowing-border yellow-glow">
+                    <img src="images/product-3.jpg.png" alt="Packaging structural elements">
+                </div>
+            </div>
+        </section>
+
+        <!-- Panel 4: Sleeve Enclosure -->
+        <section id="sleeve" class="panel reverse">
+            <div class="split-col image-col">
+                <div class="media-container glowing-border">
+                    <img src="images/product-4.jpg.png" alt="Slide-in sleeve enclosure">
+                </div>
+            </div>
+            <div class="split-col content-col">
+                <div class="section-text">
+                    <div class="section-indicator neon-cyan">04 // THE ENCLOSURE</div>
+                    <h2 class="section-title">THE FIRST LAYER</h2>
+                    <p class="section-desc">Before the box is opened, it must be unsheathed. The premium cardboard
+                        slide-in sleeve encases the hard shell, acting as the first layer of anticipation. This
+                        protective outer layer features minimal, cyberpunk-inspired graphic elements that set the tone
+                        before the unboxing even begins.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="end-divider"></div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
